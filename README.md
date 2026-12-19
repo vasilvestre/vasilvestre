@@ -46,9 +46,9 @@ I regularly speak at PHP and Symfony events in France. Recent presentations incl
 ---
 
 ### 🛠️ Open Source Projects
-- **[not-oh-my-opencode](https://github.com/vasilvestre/not-oh-my-opencode)**: OpenCode v2 harness of small, separate npm plugins, agents and skills.
+- **[not-oh-my-opencode](https://github.com/vasilvestre/not-oh-my-opencode)**: OpenCode v2 harness of 14 small, separate npm plugins (LSP diagnostics, MCP lazy-loading, tool and shell guards, hash-validated edits...), plus agents, commands and skills.
 - **[opencode-dots](https://github.com/vasilvestre/opencode-dots)**: Control plane where agents maintain repositories behind a publish gate, with per-repo autonomy and a spend cap.
-- **[opencode-lsp](https://github.com/vasilvestre/opencode-lsp)**: Diagnostics, definition, references and hover from real language servers for OpenCode.
+- **[opencode-settings-ui](https://github.com/vasilvestre/opencode-settings-ui)**: Local web app to manage OpenCode v2 configuration files.
 - **[OpenCode Contributions](https://github.com/anomalyco/opencode/pulls?q=author%3Avasilvestre)**: LSP access for plugins, desktop tool rendering.
 - **[TOTK Mod Manager](https://github.com/vasilvestre/totk-mod-manager-for-switch-emulators)**: A custom mod manager for *Tears of the Kingdom* on Switch emulators.
 - **[Symfony Contributions](https://github.com/symfony/symfony/pulls?q=author%3Avasilvestre)**: Bug fixes and improvements to the Symfony framework.
